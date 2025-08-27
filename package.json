@@ -1,0 +1,15 @@
+{
+  "name": "meta-data-pdf",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "extract.js",
+  "scripts": {
+    "start": "node extract.js"
+  },
+  "dependencies": {
+    "pdf-parse": "^1.1.1"
+  }
+}

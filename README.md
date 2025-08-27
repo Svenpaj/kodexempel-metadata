@@ -1,7 +1,26 @@
-## Detta repo är till för att hämta hem kodexempel som zip från lektions genomgångar
+# People from JSON: Metadata Extraction Example
 
-* Du bläddrar mellan olika branches för att hitta de kodexempel som du behöver.
-* Sedan laddar du ner / hämtar hem exemplet som zip.
-* Packa upp zip filen.
-* Öppna den uppzippade mappen i VSCode.
-* OBS! Läs README.md - Ifall det står att du behöver köra kommandot "npm install" och följ instruktionerna.
+This project demonstrates how to extract metadata from a pdf using JavaScript and the [pdf-parse](https://www.npmjs.com/package/pdf-parse) library.
+
+## Files
+
+- `extract.js`: The main script that extracts and prints metadata from an image file.
+- `Kursplan.pdf`: Example pdf file containing metadata.
+- `package.json`: Project configuration and dependencies.
+
+## How it works
+
+1. The script imports the `pdf-parse` library, which can read metadata from pdf files.
+2. It uses `pdfParse()` to extract metadata from `Kursplan.pdf`.
+3. The extracted metadata is printed to the console.
+
+## Usage
+
+1. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+2. **Run the script:**
+   ```bash
+   node extract.js
+   ```

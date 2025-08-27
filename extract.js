@@ -1,0 +1,12 @@
+// Import the built-in Node.js file system module
+import fs from "fs"
+// Import the pdfParse library for extracting metadata from pdf files
+import pdfParse from "pdf-parse/lib/pdf-parse.js"
+
+// Read pdf-file "kursplan.pdf" from the root 
+const data = await fs.readFileSync("./Kursplan.pdf");
+// Extract the data from the pdf-file using pdfParse
+const pdf = await pdfParse(data);
+
+// Write the data to the console.
+console.log(pdf);
