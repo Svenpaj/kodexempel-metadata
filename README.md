@@ -10,8 +10,8 @@ This project demonstrates how to extract metadata from a pdf using JavaScript an
 
 ## How it works
 
-1. The script imports the `pdf-parse` library, which can read metadata from pdf files.
-2. It uses `pdfParse()` to extract metadata from `Kursplan.pdf`.
+1. The script imports the `music-metadata` library, which can read metadata from pdf files.
+2. It uses `musicMetadata.parseFile()` to extract metadata from files in the `Music`-folder.
 3. The extracted metadata is printed to the console.
 
 ## Usage
