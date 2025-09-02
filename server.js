@@ -9,7 +9,9 @@ import mysql from 'mysql2/promise';
 // Create an Express web server instance called 'app'
 const app = express();
 
+// Middelware to allow express to handle json-data from the requests. 
 app.use(express.json())
+
 // Serve all static files (HTML, CSS, JS, images) from the 'client' folder
 // This means visiting http://localhost:3000 will show client/index.html
 app.use(express.static('client'));
@@ -30,9 +32,8 @@ const db = await mysql.createConnection({
   database: 'dm24-hbg-grupp8'
 });
 
-
 app.post('/api/test', async (request, response) => {
-
+  console.log("Nu är vi inne i endpointen för /api/test")
   console.log(request.body)
   return response.status(200).json({"test": "det funkar!"});
 });
